@@ -1,9 +1,11 @@
 ---
+import { Font } from "astro:assets";
 import "../../styles/global.css";
 ---
 
 <html lang="en">
   <head>
+    <Font cssVariable="--font-roboto" preload />
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
@@ -18,9 +20,26 @@ import "../../styles/global.css";
         <!-- Sidebar -->
         <aside class="sidebar">
           <div class="site-identity">
-            <img src="/me.jpg" width="92" height="128" alt="me" />
+            <img src="/me.jpg" width="120" height="160" alt="mine photo!!" />
             <p>me, 2022</p>
           </div>
+
+          <section class="content-section">
+            <h2>latest posts</h2>
+
+            <article class="post">
+              <a href="#">My first blog post</a>
+              <time datetime="2026-11-30">30 nov 2026</time>
+              <p>A short description of the post.</p>
+            </article>
+
+            <article class="post">
+              <a href="#">Another interesting post</a>
+              <time datetime="2026-11-20">20 nov 2026</time>
+              <p>A short description of another post.</p>
+            </article>
+          </section>
+
         </aside>
 
         <!-- Main content -->
@@ -44,22 +63,6 @@ import "../../styles/global.css";
             Here you can find things about me, my projects,
             interests, and what I'm currently working on.
             </p>
-          </section>
-
-          <section class="content-section">
-            <h2>latest posts</h2>
-
-            <article class="post">
-              <a href="#">My first blog post</a>
-              <time datetime="2026-11-30">30 nov 2026</time>
-              <p>A short description of the post.</p>
-            </article>
-
-            <article class="post">
-              <a href="#">Another interesting post</a>
-              <time datetime="2026-11-20">20 nov 2026</time>
-              <p>A short description of another post.</p>
-            </article>
           </section>
 
         </main>
