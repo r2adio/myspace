@@ -16,14 +16,14 @@ body {
 .site-container {
   max-width: 1000px;
   margin: 0 auto;
-  padding: 60px 30px;
+  padding: 70px 5px;
 }
 
 /* Sidebar + content layout */
 .site-layout {
   display: grid;
   grid-template-columns: 180px minmax(0, 1fr);
-  gap: 60px;
+  gap: 20px;
   align-items: start;
 }
 
@@ -49,21 +49,29 @@ body {
 }
 
 /* Navigation */
-.sidebar-nav {
+.navigation {
   display: flex;
   flex-direction: row;
   gap: 15px;
 }
 
-.sidebar-nav a {
-  color: #0000ee;
+.navigation a {
+  color: blue;
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color 0.1s ease;
+}
+.navigation a:hover {
+  color: white;
+  background: blue;
 }
 
-.sidebar-nav a:hover {
-  color: #fff;
-  background: #0000ee;
+.navigation a[aria-current="page"] {
+  color: red;
+  font-weight: bold;
+}
+.navigation a[aria-current="page"]:hover {
+  color: white;
+  background: red;
 }
 
 /* Main content */

@@ -1,0 +1,15 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<header class="page-header">
+  <h2>dreamspace<span style="font-weight: normal;"> by r2adio</span></h2>
+  <nav class="navigation">
+    <a href="/" aria-current={currentPath === "/" ? "page" : undefined}>home</a>
+    <a href="/blog"aria-current={currentPath === "/blog" ? "page" : undefined}>blog</a>
+    <a href="/about" aria-current={currentPath === "/about" ? "page" : undefined}>about</a>
+    <a href="/projects" aria-current={currentPath === "/projects" ? "page" : undefined}>projects</a>
+    <a href="/photos" aria-current={currentPath === "/photos" ? "page" : undefined}>photos</a>
+  </nav>
+  <hr>
+</header>

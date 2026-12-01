@@ -14,7 +14,7 @@
     "check:fix": "biome check --write"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
