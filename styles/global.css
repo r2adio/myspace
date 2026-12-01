@@ -29,23 +29,59 @@ body {
 
 /* Sidebar */
 .sidebar {
-  position: sticky;
-  top: 40px;
+  min-width: 0;
+  /* font-size: 13px; */
 }
 
 .site-identity {
-  margin-bottom: 35px;
+  margin-bottom: 30px;
+}
+
+.profile-link {
+  display: inline-block;
 }
 
 .site-identity img {
   display: block;
-  margin-bottom: 8px;
+  width: 110px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 2px;
 }
 
 .site-identity p {
   margin: 0;
-  color: #888;
   font-size: 13px;
+}
+
+.site-name {
+  margin: 12px 0 3px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Sidebar sections */
+.sidebar-sections {
+  margin-bottom: 20px;
+}
+
+.sidebar-sections h2 {
+  margin: 0 0 0px;
+  letter-spacing: 0.8px;
+}
+
+.sidebar-sections a {
+  display: block;
+  color: #blue;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.1s ease;
+}
+
+.sidebar-sections a:hover {
+  color: white;
+  background: blue;
 }
 
 /* Navigation */
@@ -67,7 +103,6 @@ body {
 
 .navigation a[aria-current="page"] {
   color: red;
-  font-weight: bold;
 }
 .navigation a[aria-current="page"]:hover {
   color: white;
@@ -85,46 +120,11 @@ body {
 
 .page-header h1 {
   font-size: 26px;
-  font-weight: 600;
   margin: 0;
 }
 
 .intro {
   margin-bottom: 45px;
-}
-
-.content-section {
-  margin-bottom: 40px;
-}
-
-.content-section h2 {
-  font-size: 19px;
-  font-weight: 600;
-  margin-bottom: 20px;
-}
-
-/* Posts */
-.post {
-  margin-bottom: 25px;
-}
-
-.post a {
-  color: #333;
-  font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.post time {
-  display: block;
-  color: #999;
-  font-size: 12px;
-  margin-top: 3px;
-}
-
-.post p {
-  color: #666;
-  margin: 5px 0;
 }
 
 /* Footer */
@@ -138,26 +138,15 @@ body {
 
 /* Responsive */
 @media (max-width: 650px) {
-  .site-container {
-    padding: 30px 20px;
-  }
-
-  .site-layout {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
   .sidebar {
-    position: static;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
   }
-
-  .sidebar-nav {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
   .site-identity {
     margin-bottom: 20px;
+  }
+  .site-identity img {
+    width: 85px;
+    height: 110px;
   }
 }
