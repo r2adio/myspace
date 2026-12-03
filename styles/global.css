@@ -1,4 +1,3 @@
-/* Global styles */
 * {
   box-sizing: border-box;
 }
@@ -12,14 +11,33 @@ body {
   line-height: 1.6;
 }
 
-/* Main wrapper */
+a {
+  display: block;
+  color: blue;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.1s ease;
+}
+a:hover,
+a:focus-visible {
+  color: white;
+  background: blue;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #000;
+  margin: 0 0;
+}
+
 .site-container {
   max-width: 1000px;
   margin: 0 auto;
   padding: 70px 5px;
 }
 
-/* Sidebar + content layout */
 .site-layout {
   display: grid;
   grid-template-columns: 180px minmax(0, 1fr);
@@ -27,7 +45,6 @@ body {
   align-items: start;
 }
 
-/* Sidebar */
 .sidebar {
   min-width: 0;
   /* font-size: 13px; */
@@ -60,45 +77,10 @@ body {
   font-size: 14px;
 }
 
-/* Sidebar sections */
-.sidebar-sections {
-  margin-bottom: 20px;
-}
-
-.sidebar-sections h2 {
-  margin: 0 0 0px;
-  letter-spacing: 0.8px;
-}
-
-.sidebar-sections a {
-  display: block;
-  color: #blue;
-  font-size: 13px;
-  line-height: 1.5;
-  text-decoration: none;
-  transition: color 0.1s ease;
-}
-
-.sidebar-sections a:hover {
-  color: white;
-  background: blue;
-}
-
-/* Navigation */
 .navigation {
   display: flex;
   flex-direction: row;
   gap: 15px;
-}
-
-.navigation a {
-  color: blue;
-  text-decoration: none;
-  transition: color 0.1s ease;
-}
-.navigation a:hover {
-  color: white;
-  background: blue;
 }
 
 .navigation a[aria-current="page"] {
@@ -109,7 +91,6 @@ body {
   background: red;
 }
 
-/* Main content */
 .main-content {
   min-width: 0;
 }
@@ -127,16 +108,14 @@ body {
   margin-bottom: 45px;
 }
 
-/* Footer */
 .site-footer {
   margin-top: 60px;
   padding-top: 20px;
-  border-top: 1px solid #eee;
+  border-top: 1px solid #aaa;
   color: #999;
   font-size: 12px;
 }
 
-/* Responsive */
 @media (max-width: 650px) {
   .sidebar {
     padding-bottom: 25px;
